@@ -1,0 +1,18 @@
+import type { ComponentChildren } from 'preact';
+import Sidebar from './Sidebar';
+
+interface AppLayoutProps {
+    children: ComponentChildren;
+}
+
+export default function AppLayout({ children }: AppLayoutProps) {
+    return (
+        <div className="app-layout">
+            <Sidebar />
+
+            <main className="main-content">
+                {children}
+            </main>
+        </div>
+    );
+}
